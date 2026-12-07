@@ -15,3 +15,13 @@ console.log('共抓到' + titles.length + '条');
 console.log(page+1);    //输出2（数字相加）
 console.log('1'+1);    //输出11（文字拼接）
 console.log(typeof page); //输出 number(查看类型）
+
+
+
+
+//var 网址 = 'https://example.com';
+//var 当前页码 = 1;
+//var 网站回的暗号 = 200;
+//var 是否成功 = true;
+//var 抓到的标题清单 = ['标题1', '标题2', '标题3'];
+//var 下一页 = null; // 没有下一页了
