@@ -1,0 +1,45 @@
+//箭头函数
+//(arg)=>{
+    //写代码逻辑    
+//}
+// const p = (arg) =>{
+//     console.log(arg*2) 
+// }
+// p(10)
+// function p(arg) => {
+//     console.log(arg*2)
+// }
+// p(10)
+// function p(arg) {
+//     console.log(arg*2)
+// }
+// const p = function(arg){
+//     console.log(aarg*2)
+// }
+
+// var nmb = (x,y) => {
+//     return x-y;
+// }
+// var res = nmb(2,5);
+// console.log(res)
+//this 绑定
+const  obj ={
+    name:'2sz',
+    say: function(){
+        this.name
+    // say: function (){
+    //     this.name
+
+    //     setTimeout(()=>{
+    //         console.log('wowowowowo,${this,name}')
+    //     },2000)
+    a = function(){
+        console.log(this.name)
+        }
+        return a
+     }
+ }
+const res = obj.say()
+
+
+console.log(res())
