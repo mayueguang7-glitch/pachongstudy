@@ -1,0 +1,26 @@
+// const arr = [2,3,4,5,6]
+// for (const value in arr){
+//     console.log(arr[value])
+// }
+// for (const value of arr){
+//     console.log(value)
+// }
+// const str = "hello world"
+// for (const value in str){
+//     console.log(str[value])
+// }
+// for (const value of str){
+//     console.log(value)
+// }
+// const set = new Set([2,3,4,5])
+// for (const value in set){
+//     console.log(value)
+// }
+
+const map = new Map()
+map.set('a1','v1')
+map.set('a2','v2')
+for (const [k,v] of map){
+    console.log(k)
+    console.log(v)
+}
