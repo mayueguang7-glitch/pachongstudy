@@ -1,0 +1,9 @@
+ try {
+   // console.log(a())
+   console.log("1211111")
+}catch(error){
+    console.log("报错信息",error)
+}finally{
+    console.log("运行")
+}
+
