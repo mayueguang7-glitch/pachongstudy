@@ -1,0 +1,19 @@
+const crypt =require('crypto.js')
+
+
+functio MediaSession(t){
+    return  crypt.MDS(t).tostring()
+}
+module.exports = MDS
+//console.log (   mds('123'))
+
+
+//const crypt = require('crypto-js')
+//pwd = crypt.MDS('123').tostring()
+//console.log(pwd);
+
+const mds = require('./daochu')
+
+res = mds('123')
+console.log(res);
+
