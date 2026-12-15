@@ -25,4 +25,4 @@ var myArray = ['a','b','d','e']
 newArray = myArray.slice()
 myArray[0] = 'z'
 console.log(myArray)
-console.log(newArray)
+console.log(newArray)// 扩展运算符、数组增删改
