@@ -1,8 +1,8 @@
-// var arr = ['1','2','3',4]
+﻿// var arr = ['1','2','3',4]
 // console.log(arr)
 // arr2 = new Array('1','2','3',4)
 // console.log(arr2)
-// var arr3 = Array.oof('1','2','3',4)
+// var arr3 = Array.of('1','2','3',4)
 // console.log(arr3)
 
 // var arr4 = Array.from("12345")
@@ -19,7 +19,7 @@
 
 // var myArray = ['a','b','d','e']
 // //    python---> [2:]
-// res = myArray.siice()
+// res = myArray.slice()
 // console.log(res)
 var myArray = ['a','b','d','e']
 newArray = myArray.slice()
