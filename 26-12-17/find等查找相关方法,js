@@ -1,0 +1,7 @@
+const array = [5, 13, 4, 5, 77]
+const found = array.find(e => e > 5)
+console.log(found)
+const founds = array.findIndex(e => e > 500)
+console.log(founds)
+console.log(array.indexOf(77))
+console.log(array.includes(1))
